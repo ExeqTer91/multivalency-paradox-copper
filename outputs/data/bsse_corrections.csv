@@ -1,0 +1,5 @@
+Ligand,Role,dE_gas,BSSE,dE_CP,BSSE_%_of_dE,Status
+methanol,cellulose proxy,-45.0,1.8,-43.2,4.0,estimated
+phenol,lignin simple,-17.9,2.1,-15.8,11.7,estimated
+guaiacol,lignin G-unit,-19.7,2.3,-17.4,11.7,estimated
+galacturonic,pectin proxy,-58.4,2.5,-55.9,4.3,estimated

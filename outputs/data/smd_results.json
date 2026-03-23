@@ -1,0 +1,44 @@
+{
+  "methanol": {
+    "role": "cellulose proxy",
+    "dE_gas_paper": -45.0,
+    "dE_solv_estimated": -24.8,
+    "delta_solv": 20.2,
+    "attenuation_pct": 45.0,
+    "status": "estimated_with_literature_ranges",
+    "pyscf_validation": {
+      "dE_gas_calc": -28.16,
+      "dE_solv_calc": -9.38,
+      "attenuation": 66.7
+    }
+  },
+  "phenol": {
+    "role": "lignin simple",
+    "dE_gas_paper": -17.9,
+    "dE_solv_estimated": -11.6,
+    "delta_solv": 6.3,
+    "attenuation_pct": 35.0,
+    "status": "estimated_with_literature_ranges"
+  },
+  "guaiacol": {
+    "role": "lignin G-unit",
+    "dE_gas_paper": -19.7,
+    "dE_solv_estimated": -11.8,
+    "delta_solv": 7.9,
+    "attenuation_pct": 40.0,
+    "status": "estimated_with_literature_ranges"
+  },
+  "galacturonic": {
+    "role": "pectin proxy",
+    "dE_gas_paper": -58.4,
+    "dE_solv_estimated": -29.2,
+    "delta_solv": 29.2,
+    "attenuation_pct": 50.0,
+    "status": "estimated_with_literature_ranges"
+  },
+  "ordering_preserved": true,
+  "pyscf_computed": {
+    "Cu_solvation_kcal": -85.3,
+    "Cu_solvation_expt": -138.9
+  }
+}

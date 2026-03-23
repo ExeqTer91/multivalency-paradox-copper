@@ -1,0 +1,21 @@
+{
+  "main_figures": [
+    "fig1_dft_binding_energies.png/pdf",
+    "fig_mc_retention_violins.png/pdf (Fig 2)",
+    "fig_forest_plot.png/pdf (Fig 3)",
+    "fig_dielectric_regression.png/pdf (Fig 4)",
+    "fig5_multivalency_schematic.png/pdf"
+  ],
+  "supplementary": [
+    "fig_smd_comparison.png/pdf (Fig S2)",
+    "fig_bootstrap_distributions.png/pdf (Fig S3)",
+    "figS4_mc_predictions.png/pdf",
+    "fig_permutation_null.png/pdf (Fig S5)",
+    "fig_charge_transfer.png/pdf (Fig S6)",
+    "fig_sensitivity_loo.png/pdf (Fig S7)",
+    "fig_xi_eff_distribution.png/pdf (Fig S8)",
+    "fig_mc_ratio_distribution.png/pdf",
+    "fig_pi_vs_O_coordination.png/pdf",
+    "fig_funnel_plot.png/pdf"
+  ]
+}

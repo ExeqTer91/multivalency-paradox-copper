@@ -1,0 +1,5 @@
+Ligand,Role,dE_gas_paper_kcal/mol,dE_solv_est_kcal/mol,Delta_solv,Attenuation_%,Status
+methanol,cellulose proxy,-45.0,-24.8,20.2,45.0,estimated_with_literature_ranges
+phenol,lignin simple,-17.9,-11.6,6.3,35.0,estimated_with_literature_ranges
+guaiacol,lignin G-unit,-19.7,-11.8,7.9,40.0,estimated_with_literature_ranges
+galacturonic,pectin proxy,-58.4,-29.2,29.2,50.0,estimated_with_literature_ranges

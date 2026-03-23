@@ -1,0 +1,104 @@
+{
+  "permutation_test": {
+    "observed_diff": 24.6167,
+    "p_value": 0.1,
+    "count_extreme": 1,
+    "n_permutations": 10,
+    "all_diffs": [
+      -30.2167,
+      -12.8833,
+      -6.4667,
+      -6.1333,
+      -5.8833,
+      0.2833,
+      0.8667,
+      17.6167,
+      18.2,
+      24.6167
+    ]
+  },
+  "cohen_d": {
+    "observed": 2.0218,
+    "bootstrap_median": 2.0218,
+    "ci_95": [
+      1.2723,
+      9.0614
+    ],
+    "ci_90": [
+      1.2977,
+      8.9448
+    ],
+    "n_valid_boot": 88839,
+    "n_boot": 100000
+  },
+  "mean_difference": {
+    "observed": 24.6167,
+    "bootstrap_median": 24.6167,
+    "ci_95": [
+      8.05,
+      36.95
+    ]
+  },
+  "spearman": {
+    "rho": 0.8944,
+    "p_value": 0.0405,
+    "ci_95": [
+      0.7255,
+      1.0
+    ],
+    "n_valid_boot": 92069
+  },
+  "bayesian": {
+    "prob_higher": 0.9438,
+    "posterior_mean_diff": 27.7546,
+    "credible_interval_95": [
+      -14.7402,
+      64.6761
+    ]
+  },
+  "leave_one_out": [
+    {
+      "excluded": "cotton_shahidi",
+      "rho": 0.9487,
+      "p_value": 0.0513
+    },
+    {
+      "excluded": "cotton_subbiah",
+      "rho": 0.9487,
+      "p_value": 0.0513
+    },
+    {
+      "excluded": "cotton_tan",
+      "rho": 0.9487,
+      "p_value": 0.0513
+    },
+    {
+      "excluded": "linen_coroa",
+      "rho": 0.7746,
+      "p_value": 0.2254
+    },
+    {
+      "excluded": "jute_gogoi",
+      "rho": 0.7746,
+      "p_value": 0.2254
+    }
+  ],
+  "heterogeneity": {
+    "Q": 46.8763,
+    "df": 4,
+    "I2_percent": 91.47,
+    "tau2": 267.977,
+    "note": "SE assumed at 5% for all studies"
+  },
+  "egger_test": {
+    "intercept": -7.6455,
+    "slope": 109.172,
+    "p_value": 0.0007,
+    "note": "n=5 underpowered; reported for methodological completeness"
+  },
+  "welch_t": {
+    "t": 2.8577,
+    "p_two_tailed": 0.1034,
+    "p_one_tailed": 0.0517
+  }
+}

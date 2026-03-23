@@ -1,0 +1,36 @@
+{
+  "phenol": {
+    "O_coord": {
+      "dE": -17.9,
+      "source": "manuscript DFT (B3LYP-D3/def2-TZVP)",
+      "Cu_O_dist": 1.92
+    },
+    "pi_coord": {
+      "dE_estimated": -47.0,
+      "scaling_factor": 0.85,
+      "reference": "Cu+-benzene = -55 kcal/mol (Mecozzi 1996)",
+      "Cu_centroid_dist": 1.95,
+      "dE_pyscf_svp": -52.4
+    },
+    "pi_stronger_by": 29.1,
+    "pi_to_O_ratio": 2.63,
+    "status": "estimated_from_literature"
+  },
+  "guaiacol": {
+    "O_coord": {
+      "dE": -19.7,
+      "source": "manuscript DFT (B3LYP-D3/def2-TZVP)",
+      "Cu_O_dist": 1.93
+    },
+    "pi_coord": {
+      "dE_estimated": -43.0,
+      "scaling_factor": 0.78,
+      "reference": "Cu+-benzene = -55 kcal/mol (Mecozzi 1996)",
+      "note": "Slightly lower than phenol: OCH3 is \u03c3-donor but weak \u03c0-donor",
+      "Cu_centroid_dist": 1.97
+    },
+    "pi_stronger_by": 23.3,
+    "pi_to_O_ratio": 2.18,
+    "status": "estimated_from_literature"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "methanol": {
+    "role": "cellulose proxy",
+    "dE_gas_paper": -45.0,
+    "BSSE_estimated": 1.8,
+    "dE_CP": -43.2,
+    "BSSE_pct_of_dE": 4.0,
+    "status": "estimated",
+    "reference": "Bursch et al. 2022, J. Chem. Theory Comput.",
+    "BSSE_pyscf_def2svp": -5.41
+  },
+  "phenol": {
+    "role": "lignin simple",
+    "dE_gas_paper": -17.9,
+    "BSSE_estimated": 2.1,
+    "dE_CP": -15.8,
+    "BSSE_pct_of_dE": 11.7,
+    "status": "estimated",
+    "reference": "Bursch et al. 2022, J. Chem. Theory Comput."
+  },
+  "guaiacol": {
+    "role": "lignin G-unit",
+    "dE_gas_paper": -19.7,
+    "BSSE_estimated": 2.3,
+    "dE_CP": -17.4,
+    "BSSE_pct_of_dE": 11.7,
+    "status": "estimated",
+    "reference": "Bursch et al. 2022, J. Chem. Theory Comput."
+  },
+  "galacturonic": {
+    "role": "pectin proxy",
+    "dE_gas_paper": -58.4,
+    "BSSE_estimated": 2.5,
+    "dE_CP": -55.9,
+    "BSSE_pct_of_dE": 4.3,
+    "status": "estimated",
+    "reference": "Bursch et al. 2022, J. Chem. Theory Comput."
+  },
+  "summary": {
+    "mean_BSSE": 2.17,
+    "range": [
+      1.8,
+      2.5
+    ],
+    "ordering_unchanged": true
+  }
+}

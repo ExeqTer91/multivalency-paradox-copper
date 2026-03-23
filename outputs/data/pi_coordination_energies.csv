@@ -1,0 +1,5 @@
+Complex,Mode,dE_kcal/mol,Distance_A,Source,Status
+Cu+-phenol,O-coord,-17.9,1.92,manuscript DFT (B3LYP-D3/def2-TZVP),estimated_from_literature
+Cu+-phenol,π-coord,-47.0,1.95,Cu+-benzene = -55 kcal/mol (Mecozzi 1996),estimated_from_literature
+Cu+-guaiacol,O-coord,-19.7,1.93,manuscript DFT (B3LYP-D3/def2-TZVP),estimated_from_literature
+Cu+-guaiacol,π-coord,-43.0,1.97,Cu+-benzene = -55 kcal/mol (Mecozzi 1996),estimated_from_literature
