@@ -1,0 +1,50 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "ywMB54qsKmrWCRThNetQv"
+uri = "file://cui-lignin-multivalency/outputs/figures/fig1_dft_binding_energies.png"
+type = "image"
+title = "Figure 1: DFT Cu+ Binding Energies"
+
+[[outputs]]
+id = "xKmTWgg1tbNrQ3wWqqQG6"
+uri = "file://cui-lignin-multivalency/outputs/figures/fig2_thermodynamic_predictions.png"
+type = "image"
+title = "Figure 2: Thermodynamic Model Predictions"
+
+[[outputs]]
+id = "zeYXNQxoRpWmoLhTUPFGg"
+uri = "file://cui-lignin-multivalency/outputs/figures/fig3_meta_analysis_scatter.png"
+type = "image"
+title = "Figure 3: Meta-Analysis Scatter"
+
+[[outputs]]
+id = "GJrAPmgCGqgDA9VPszhil"
+uri = "file://cui-lignin-multivalency/outputs/figures/fig4_dielectric_regression.png"
+type = "image"
+title = "Figure 4: Dielectric Regression"
+
+[[outputs]]
+id = "TGKcejaa3XW_Ned8rBBqN"
+uri = "file://cui-lignin-multivalency/outputs/figures/fig5_multivalency_schematic.png"
+type = "image"
+title = "Figure 5: Multivalency Paradox Schematic"
+
+[[outputs]]
+id = "gjZdwiquy5aHCSsllMexv"
+uri = "file://cui-lignin-multivalency/outputs/data/statistics_summary.json"
+type = "unspecified"
+title = "Statistics Summary (JSON)"
+
+[[outputs]]
+id = "ZW8SCFyxTT72k8wHZAVVc"
+uri = "file://cui-lignin-multivalency/docs/results_summary.md"
+type = "text"
+title = "Results Summary"
+
+[[outputs]]
+id = "2ja23TgcflI2F_zc_k_L3"
+uri = "file://cui-lignin-multivalency/formatted_references.txt"
+type = "text"
+title = "Formatted References - Frontiers Harvard Style (51 entries)"

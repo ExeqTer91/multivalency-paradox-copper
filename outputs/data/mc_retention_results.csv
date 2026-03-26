@@ -1,6 +1,0 @@
-Fiber,Predicted_Median_%,CI_95_Low,CI_95_High,Observed_%,Within_95CI
-cotton,94.35,84.82,98.32,55.5,False
-lyocell,93.63,79.67,98.41,83.7,True
-linen,97.06,92.2,99.09,79.8,False
-hemp,96.93,91.69,99.09,N/A,False
-jute,97.54,92.31,99.35,80.5,False

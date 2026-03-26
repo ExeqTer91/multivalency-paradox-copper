@@ -1,0 +1,69 @@
+{
+  "cotton_mean": 55.53333333333333,
+  "cotton_sd": 14.907827921375173,
+  "highlignin_mean": 80.15,
+  "highlignin_sd": 0.4949747468305853,
+  "mean_diff": 24.616666666666674,
+  "welch_t": 2.857700590667349,
+  "welch_p": 0.1033561087877272,
+  "cohens_d": 2.0218123509862997,
+  "mann_u": 6.0,
+  "mann_p": 0.1,
+  "spearman_rho": 0.8944271909999159,
+  "spearman_p": 0.04051932635383402,
+  "perm_p": 0.1,
+  "perm_obs_diff": 24.616666666666674,
+  "boot_d_ci": [
+    1.27230285888237,
+    100.95397011327778
+  ],
+  "boot_rho_ci": [
+    0.0,
+    1.0
+  ],
+  "boot_diff_ci": [
+    8.050000000000011,
+    36.949999999999996
+  ],
+  "p_d_gt0": 1.0,
+  "p_rho_gt0": 0.92004,
+  "p_diff_gt0": 1.0,
+  "loo_min_rho": 0.7745966692414834,
+  "loo_results": [
+    {
+      "removed": "Shahidi 2018",
+      "removed_substrate": "cotton",
+      "rho": 0.9486832980505139
+    },
+    {
+      "removed": "Subbiah 2022",
+      "removed_substrate": "cotton",
+      "rho": 0.9486832980505139
+    },
+    {
+      "removed": "Tan 2022",
+      "removed_substrate": "cotton",
+      "rho": 0.9486832980505139
+    },
+    {
+      "removed": "Coroa 2021",
+      "removed_substrate": "linen",
+      "rho": 0.7745966692414834
+    },
+    {
+      "removed": "Gogoi 2022",
+      "removed_substrate": "jute",
+      "rho": 0.7745966692414834
+    }
+  ],
+  "dielectric_r": 0.9951194479065929,
+  "dielectric_p": 0.004880552093407098,
+  "dielectric_r2": 0.9902627156019222,
+  "dielectric_slope": 1.8889436909165638,
+  "dielectric_intercept": 1.9870879572544187,
+  "jute_predicted": 24.65441224825318,
+  "ct_r": 0.9948415962009721,
+  "ct_p": 0.0051584037990277665,
+  "n_80_power": 6.0,
+  "n_90_power": 7.0
+}
